@@ -77,7 +77,7 @@ export default function Hero() {
           <div className="overflow-hidden rounded-[2rem] shadow-lift">
             <img
               src={heroImage}
-              alt="Doctor consulting a patient in a modern, comfortable clinic (demo photography)"
+              alt="Smiling doctor with a stethoscope wearing a white coat (demo photography)"
               className="aspect-[4/3] w-full object-cover"
               loading="eager"
             />
