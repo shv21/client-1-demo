@@ -150,7 +150,7 @@ export const facilityGallery = [
 ];
 
 export const heroImage =
-  'https://images.unsplash.com/photo-1651008376811-b90baee60c1f?q=80&w=1400&h=1050&fit=crop&crop=faces&auto=format';
+  'https://images.unsplash.com/photo-1666214280557-f1b5022eb634?q=80&w=1600&auto=format&fit=crop';
 
 export const aboutImage =
   'https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?q=80&w=1400&auto=format&fit=crop';
